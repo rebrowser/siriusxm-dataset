@@ -227,14 +227,14 @@
     "name": "relatedChannels",
     "type": "array",
     "description": "Related channel IDs",
-    "fillRate": 51,
+    "fillRate": 50,
     "premium": false
   },
   {
     "name": "showSchedules",
     "type": "array",
     "description": "Scheduled shows with showId, showName, showLogo, startTime, endTime, duration (ms)",
-    "fillRate": 98,
+    "fillRate": 99,
     "premium": true
   }
 ]

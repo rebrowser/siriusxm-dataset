@@ -1,11 +1,11 @@
 # SiriusXM Channels & Airplay Dataset
 
-![Updated](https://img.shields.io/badge/updated-2026--12--03-brightgreen?style=flat-square)&nbsp;![Records](https://img.shields.io/badge/records-66.0M-blue?style=flat-square)&nbsp;[![Rebrowser](https://img.shields.io/badge/full%20dataset-rebrowser.net-orange?style=flat-square)](https://rebrowser.net/products/datasets/siriusxm)
+![Updated](https://img.shields.io/badge/updated-2026--12--04-brightgreen?style=flat-square)&nbsp;![Records](https://img.shields.io/badge/records-66.1M-blue?style=flat-square)&nbsp;[![Rebrowser](https://img.shields.io/badge/full%20dataset-rebrowser.net-orange?style=flat-square)](https://rebrowser.net/products/datasets/siriusxm)
 
 Satellite radio channel lineup with genres, categories, channel numbers across platforms, and real-time play-by-play track history across SiriusXM music channels.
 
 
-The [SiriusXM dataset](https://rebrowser.net/products/datasets/siriusxm) on Rebrowser is **free** — but GitHub has file size and storage limits, so this repo contains a limited sample. For the full dataset (66.0M records, updated daily), visit [rebrowser.net/products/datasets/siriusxm](https://rebrowser.net/products/datasets/siriusxm).
+The [SiriusXM dataset](https://rebrowser.net/products/datasets/siriusxm) on Rebrowser is **free** — but GitHub has file size and storage limits, so this repo contains a limited sample. For the full dataset (66.1M records, updated daily), visit [rebrowser.net/products/datasets/siriusxm](https://rebrowser.net/products/datasets/siriusxm).
 
 
 This dataset contains **2** entities, each in its own folder: Radio Channels (`channels`), Channel Plays (`channel-plays`). See below for a full field breakdown, sample counts, and data distributions for each.
@@ -21,7 +21,7 @@ SiriusXM satellite radio channels with names, channel numbers, categories, genre
 
 
 
-> **853** total records from 2025-12-28 to 2026-11-15, **850** rows in this sample (99.6% of full dataset).
+> **855** total records from 2025-12-28 to 2026-11-29, **853** rows in this sample (99.8% of full dataset).
 > Exported as a single file, overwritten daily.
 
 ![Data Growth](channels/chart-growth.svg)
@@ -60,8 +60,8 @@ SiriusXM satellite radio channels with names, channel numbers, categories, genre
 | `deliveryTypes` | `array` | 100% | Delivery methods (satellite, ip, mobile) |
 | `packages` | `array` | 100% | Subscription package IDs that include this channel |
 | `artistsYouHear` | `array` | 22% | Artists/hosts featured on this channel |
-| `relatedChannels` | `array` | 51% | Related channel IDs |
-| `showSchedules` 🔒 | `array` | 98% | Scheduled shows with showId, showName, showLogo, startTime, endTime, duration (ms) |
+| `relatedChannels` | `array` | 50% | Related channel IDs |
+| `showSchedules` 🔒 | `array` | 99% | Scheduled shows with showId, showName, showLogo, startTime, endTime, duration (ms) |
 
 
 
@@ -78,8 +78,8 @@ SiriusXM satellite radio channels with names, channel numbers, categories, genre
 
 | Value | Count | Share |
 | --- | --- | --- |
-| Music | 471 | `███████████░░░░░░░░░` 55.2% |
-| Sports | 302 | `███████░░░░░░░░░░░░░` 35.4% |
+| Music | 472 | `███████████░░░░░░░░░` 55.2% |
+| Sports | 303 | `███████░░░░░░░░░░░░░` 35.4% |
 | Talk & Entertainment | 45 | `█░░░░░░░░░░░░░░░░░░░` 5.3% |
 | News & Issues | 23 | `█░░░░░░░░░░░░░░░░░░░` 2.7% |
 | Comedy | 11 | `░░░░░░░░░░░░░░░░░░░░` 1.3% |
@@ -119,7 +119,7 @@ Real-time track play log for SiriusXM channels — every song played with artist
 
 
 
-> **66,013,573** total records from 2021-10-10 to 2026-11-29, **up to 600,000** rows in this sample (0.91% of full dataset).
+> **66,109,817** total records from 2021-10-10 to 2026-11-29, **up to 600,000** rows in this sample (0.91% of full dataset).
 > Exported as one file per day, up to 10,000 rows each, last 60 days retained.
 
 ![Data Growth](channel-plays/chart-growth.svg)
@@ -159,7 +159,7 @@ Rebrowser web viewer lets you filter, sort, and export any slice of this dataset
 
 ↳ `[{"field":"categoryName","op":"is","value":"Music"},{"sort":"name ASC"}]`
 
-[Sports Channels](https://rebrowser.net/products/datasets/siriusxm/channels/views/sports-channels) — 300 records
+[Sports Channels](https://rebrowser.net/products/datasets/siriusxm/channels/views/sports-channels) — 302 records
 
 ↳ `[{"field":"categoryName","op":"is","value":"Sports"},{"sort":"name ASC"}]`
 
@@ -167,7 +167,7 @@ Rebrowser web viewer lets you filter, sort, and export any slice of this dataset
 
 ↳ `[{"field":"genreName","op":"is","value":"All Xtra"},{"sort":"name ASC"}]`
 
-[Talk & Entertainment Channels](https://rebrowser.net/products/datasets/siriusxm/channels/views/talk-entertainment-channels) — 44 records
+[Talk & Entertainment Channels](https://rebrowser.net/products/datasets/siriusxm/channels/views/talk-entertainment-channels) — 45 records
 
 ↳ `[{"field":"categoryName","op":"is","value":"Talk & Entertainment"},{"sort":"name ASC"}]`
 
@@ -183,23 +183,23 @@ Rebrowser web viewer lets you filter, sort, and export any slice of this dataset
 ### Channel Plays
 
 
-[Recent Track Plays](https://rebrowser.net/products/datasets/siriusxm/channel-plays/views/recent-plays) — 65,477,449 records
+[Recent Track Plays](https://rebrowser.net/products/datasets/siriusxm/channel-plays/views/recent-plays) — 65,520,255 records
 
 ↳ `[{"sort":"playedAt DESC"}]`
 
-[Plays with Album Metadata](https://rebrowser.net/products/datasets/siriusxm/channel-plays/views/plays-with-albums) — 7,443,626 records
+[Plays with Album Metadata](https://rebrowser.net/products/datasets/siriusxm/channel-plays/views/plays-with-albums) — 7,483,498 records
 
 ↳ `[{"field":"album","op":"isNotEmpty"},{"sort":"playedAt DESC"}]`
 
-[Music Channel Plays](https://rebrowser.net/products/datasets/siriusxm/channel-plays/views/music-channel-plays) — 60,500,408 records
+[Music Channel Plays](https://rebrowser.net/products/datasets/siriusxm/channel-plays/views/music-channel-plays) — 60,539,417 records
 
 ↳ `[{"field":"channelCategoryName","op":"is","value":"Music"},{"sort":"playedAt DESC"}]`
 
-[Pop Channel Plays](https://rebrowser.net/products/datasets/siriusxm/channel-plays/views/pop-channel-plays) — 15,787,833 records
+[Pop Channel Plays](https://rebrowser.net/products/datasets/siriusxm/channel-plays/views/pop-channel-plays) — 15,797,101 records
 
 ↳ `[{"field":"channelGenreName","op":"is","value":"Pop"},{"sort":"playedAt DESC"}]`
 
-[Long-Form Content (5+ Min)](https://rebrowser.net/products/datasets/siriusxm/channel-plays/views/long-form-content) — 708,866 records
+[Long-Form Content (5+ Min)](https://rebrowser.net/products/datasets/siriusxm/channel-plays/views/long-form-content) — 712,337 records
 
 ↳ `[{"field":"durationSeconds","op":"gt","value":300},{"sort":"playedAt DESC"}]`
 
