@@ -19,7 +19,7 @@
   <!-- bars (Added, right axis) -->
   <rect x="59" y="237" width="30" height="3"
           rx="1" fill="#22c55eb3" />
-  <rect x="91" y="81" width="30" height="159"
+  <rect x="91" y="80" width="30" height="160"
           rx="1" fill="#22c55eb3" />
   <rect x="123" y="82" width="30" height="158"
           rx="1" fill="#22c55eb3" />
@@ -63,10 +63,10 @@
           rx="1" fill="#22c55eb3" />
   <rect x="763" y="73" width="30" height="167"
           rx="1" fill="#22c55eb3" />
-  <rect x="795" y="187" width="30" height="53"
+  <rect x="795" y="139" width="30" height="101"
           rx="1" fill="#22c55eb3" />
   <!-- line (Total, left axis) -->
-  <polyline points="74,240 106,232 138,223 170,215 202,206 234,199 266,190 298,182 330,174 362,165 394,157 426,148 458,140 490,131 522,123 554,114 586,106 618,97 650,88 682,79 714,70 746,62 778,53 810,50" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <polyline points="74,240 106,232 138,223 170,215 202,207 234,199 266,191 298,183 330,175 362,166 394,158 426,149 458,141 490,133 522,124 554,116 586,107 618,99 650,90 682,81 714,73 746,64 778,55 810,50" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
   <!-- left y-axis labels (Total) -->
   <text x="52" y="56" text-anchor="end"
            font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="10" fill="#586069"
