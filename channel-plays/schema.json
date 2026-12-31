@@ -45,7 +45,7 @@
     "name": "album",
     "type": "string",
     "description": "Album title",
-    "fillRate": 13,
+    "fillRate": 14,
     "premium": false
   },
   {
